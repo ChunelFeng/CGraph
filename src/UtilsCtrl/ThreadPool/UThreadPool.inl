@@ -12,6 +12,7 @@
 #include "UThreadPool.h"
 
 CGRAPH_NAMESPACE_BEGIN
+
 template<typename FunctionType>
 auto UThreadPool::commit(FunctionType&& func, CIndex index)
 -> std::future<decltype(std::declval<typename std::decay<FunctionType>::type>()())> {
